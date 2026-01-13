@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Data & outputs (do not publish)
+data/raw/*.csv
+outputs/*.csv
+analysis_outputs/
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
